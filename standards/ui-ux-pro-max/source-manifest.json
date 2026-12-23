@@ -14,13 +14,34 @@
     "continue", "codebuddy", "droid", "warp", "augment", "antigravity",
     "openclaw", "autoclaw"
   ],
+  "review_date": "2026-12-23",
   "verification_status": {
     "skill_json_inspected": true,
-    "full_source_review": false,
-    "license_text_review": false,
-    "dependency_security_review": false,
+    "root_license_inspected": true,
+    "cli_readme_inspected": true,
+    "cli_package_manifest_inspected": true,
+    "cli_lockfile_inspected": true,
+    "security_policy_inspected": true,
+    "upstream_issue_481_reviewed": true,
+    "upstream_issue_544_and_maintainer_response_reviewed": true,
+    "full_source_code_review": false,
+    "published_npm_tarball_verification": false,
+    "license_scope_fully_resolved": false,
+    "dependency_vulnerability_scan": false,
+    "installer_behavior_review": false,
     "runtime_installation_test": false,
     "accessibility_validation": false
   },
-  "note": "This manifest records observed upstream metadata only. Recheck the upstream release and full license before installation, redistribution or production use."
+  "observed_discrepancies": {
+    "cli_version_alignment": "skill.json declares 2.15.0; inspected cli/package.json and cli/package-lock.json declare 2.5.0",
+    "published_cli_2_15_0_readme": "Maintainer response on upstream issue 544 says the published 2.15.0 tarball may retain the prior CC-BY-NC-4.0 README statement despite the current repository README correction",
+    "ui_styling_license": "SKILL.md frontmatter declares MIT while sibling LICENSE.txt contains Apache-2.0; upstream issue 544 remains open and maintainer confirms mismatch unresolved"
+  },
+  "adoption_decision": {
+    "reference_use": "allowed as a research reference",
+    "production_cli_installation": "blocked pending exact artifact, dependency and installer review",
+    "ui_styling_redistribution": "blocked pending upstream owner resolution of conflicting licence notices",
+    "cross_repository_rollout": "not authorised"
+  },
+  "note": "This is a source-document and manifest review, not legal advice, a complete source audit, an npm artifact verification, or a vulnerability scan. Recheck a specific release/tag and exact package artifact before any pilot."
 }

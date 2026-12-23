@@ -1,6 +1,6 @@
 # Shared UI/UX Design-Engineering Standard
 
-**Status:** Proposed for review; not yet adopted as an operational mandate  
+**Status:** Shared standard proposed for repository review; six-capability architecture approved on 2026-12-23; implementation and institutional adoption remain staged  
 **Source:** [UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)  
 **Source version recorded:** 2.15.0  
 **License declared by source:** MIT (verify the complete upstream license before redistribution)
@@ -8,6 +8,12 @@
 ## Purpose
 
 Establish a reusable design-engineering capability for interfaces developed across participating repositories. The standard supplies a common quality baseline without merging institutions, transferring governance authority, or imposing a single visual identity.
+
+## Approved capability architecture
+
+The shared service has six approved capabilities: Design Intelligence, Design Systems, Component Engineering, UX Research, Accessibility and Quality Assurance, and Design Governance. Their mandates, outputs, boundaries, operating lifecycle, evidence gates and decision scope are defined in [CAPABILITY-CHARTER.md](./CAPABILITY-CHARTER.md).
+
+Approval applies to the capability architecture and its autonomy-preserving operating model. It does not mean the capabilities are fully implemented, that upstream software has been installed or audited, or that any institution has adopted or accepted a product.
 
 ## Shared baseline
 
