@@ -1,0 +1,31 @@
+{
+  "dataset_notice": "SYNTHETIC TEST DATA — not an official university timetable",
+  "rooms": [
+    {"id": "ROOM-A101", "capacity": 40, "campus_id": "CAMPUS-A"},
+    {"id": "ROOM-B204", "capacity": 25, "campus_id": "CAMPUS-A"}
+  ],
+  "events": [
+    {
+      "id": "EVENT-001",
+      "offering_id": "OFFERING-CGN102-Y1-S1",
+      "start": "2026-09-01T09:00:00+03:00",
+      "end": "2026-09-01T10:00:00+03:00",
+      "room_id": "ROOM-A101",
+      "delivery_mode": "in_person",
+      "expected_enrolment": 32,
+      "cohort_ids": ["COHORT-Y1-GEOGRAPHY"],
+      "instructor_ids": ["STAFF-EXAMPLE-01"]
+    },
+    {
+      "id": "EVENT-002",
+      "offering_id": "OFFERING-LOGIC-Y1-S1",
+      "start": "2026-09-01T10:00:00+03:00",
+      "end": "2026-09-01T11:00:00+03:00",
+      "room_id": "ROOM-B204",
+      "delivery_mode": "in_person",
+      "expected_enrolment": 20,
+      "cohort_ids": ["COHORT-Y1-HUMANITIES"],
+      "instructor_ids": ["STAFF-EXAMPLE-02"]
+    }
+  ]
+}
