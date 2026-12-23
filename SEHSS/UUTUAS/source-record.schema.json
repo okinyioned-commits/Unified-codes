@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/uutuas/source-record.schema.json",
+  "title": "UUTUAS Source Record",
+  "description": "Evidence record for an official or research source used in university timetable and unit analysis. The example.invalid identifier is a placeholder and must be replaced before publication.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source_id", "institution_name", "jurisdiction", "source_type", "source_url", "source_status", "coverage_status", "checked_at", "evidence_scope"],
+  "properties": {
+    "source_id": {"type": "string", "pattern": "^SRC-[A-Z0-9-]+$"},
+    "institution_name": {"type": "string", "minLength": 1},
+    "institution_type": {"type": "string", "enum": ["public_university", "private_university", "university_college", "technical_university", "regulator", "qualification_authority", "research_source", "other"]},
+    "jurisdiction": {"type": "string", "minLength": 1, "description": "Country or territory; do not infer from institution name."},
+    "region": {"type": ["string", "null"]},
+    "source_type": {"type": "string", "enum": ["official_timetable", "academic_calendar", "course_catalogue", "unit_catalogue", "programme_specification", "regulator_standard", "qualification_framework", "institution_policy", "research_publication", "other"]},
+    "source_url": {"type": "string", "format": "uri"},
+    "source_owner": {"type": ["string", "null"]},
+    "academic_year_or_version": {"type": ["string", "null"]},
+    "published_at": {"type": ["string", "null"], "format": "date"},
+    "checked_at": {"type": "string", "format": "date-time"},
+    "source_status": {"type": "string", "enum": ["current_official", "official_archived", "official_draft", "secondary_research", "unverified", "unavailable"]},
+    "coverage_status": {"type": "string", "enum": ["not_assessed", "link_only", "metadata_verified", "partial_content_reviewed", "full_scope_reviewed", "blocked", "not_found"]},
+    "evidence_scope": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "enum": ["academic_calendar", "unit_identity", "unit_credits", "contact_hours", "notional_workload", "programme_structure", "class_sections", "meeting_patterns", "rooms", "instructors", "cohorts", "examinations", "delivery_mode", "institution_rules"]}},
+    "jurisdiction_rule_pack": {"type": ["string", "null"]},
+    "access_conditions": {"type": ["string", "null"]},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "reviewer_status": {"type": "string", "enum": ["not_reviewed", "internal_reviewed", "independently_reviewed"]},
+    "notes": {"type": ["string", "null"]}
+  }
+}
