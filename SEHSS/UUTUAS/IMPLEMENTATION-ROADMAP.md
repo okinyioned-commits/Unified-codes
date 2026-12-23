@@ -81,7 +81,7 @@ A green software test does not prove academic correctness. A successful GitHub c
 - [ ] Unit and programme analysis.
 - [ ] Credit/workload analysis.
 - [ ] Calendar comparison.
-- [ ] Timetable conflict analysis.
+- [x] First explicit-event conflict validator prototype: room, cohort, instructor and capacity checks; see engine/ and its passing test suite.\n- [ ] Extend timetable analysis to calendar recurrence, travel time, staff availability, equipment/accessibility and examination conflicts.
 
 ### M4 — Optimization prototype
 - [ ] Define hard and soft constraints.
@@ -94,6 +94,17 @@ A green software test does not prove academic correctness. A successful GitHub c
 - [ ] Improve data quality and accessibility.
 - [ ] Expand country and institution coverage.
 - [ ] Publish versioned research outputs.
+
+### M3 prototype evidence — 23 December 2026
+
+- [x] Implemented a standard-library Python validator for explicitly supplied timetable occurrences.
+- [x] Added ten deterministic unit tests; all passed locally.
+- [x] Added GitHub Actions validation; run 51348326175 completed successfully.
+- [x] Added a clearly labelled synthetic timetable dataset.
+- [ ] Independent technical and scheduling review.
+- [ ] Validate the model against dated, authorized real university timetables.
+- [ ] Add recurrence/calendar expansion and institution-specific policy rules.
+- [ ] Design and test optimization only after the hard-constraint model is reviewed.
 
 ## 6. User collaboration
 
