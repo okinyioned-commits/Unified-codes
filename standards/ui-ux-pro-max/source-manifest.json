@@ -1,0 +1,26 @@
+{
+  "name": "ui-ux-pro-max",
+  "displayName": "UI/UX Pro Max",
+  "version_recorded": "2.15.0",
+  "author": "NextLevelBuilder",
+  "license_declared_upstream": "MIT",
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "metadata_file": "skill.json",
+  "metadata_blob_sha_at_inspection": "cd1ef542ff5bb56d9042f1b8f7fc80b16861a4ca",
+  "install_command_documented_upstream": "npx ui-ux-pro-max-cli init --ai {{platform}}",
+  "platforms_listed_upstream": [
+    "claude", "cursor", "windsurf", "copilot", "kiro", "roocode",
+    "kilocode", "codex", "qoder", "gemini", "trae", "opencode",
+    "continue", "codebuddy", "droid", "warp", "augment", "antigravity",
+    "openclaw", "autoclaw"
+  ],
+  "verification_status": {
+    "skill_json_inspected": true,
+    "full_source_review": false,
+    "license_text_review": false,
+    "dependency_security_review": false,
+    "runtime_installation_test": false,
+    "accessibility_validation": false
+  },
+  "note": "This manifest records observed upstream metadata only. Recheck the upstream release and full license before installation, redistribution or production use."
+}
