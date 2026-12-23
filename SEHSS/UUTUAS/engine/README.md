@@ -43,3 +43,8 @@ Each event is one scheduled occurrence with an offering identifier, timezone-awa
 - Authentication, multi-tenant storage, privacy/security review, deployment and operational acceptance.
 
 Every additional rule must be configurable by institution and jurisdiction and verified against official evidence before being treated as a hard constraint.
+
+
+## Current CI evidence
+
+The implementation branch validation completed successfully on 23 December 2026. See [GitHub Actions run 51348326175](https://github.com/okinyioned-commits/Unified-codes/actions/runs/51348326175). The workflow runs the ten unit tests and validates the synthetic JSON. This run is software validation only, not independent academic review or institutional approval.
