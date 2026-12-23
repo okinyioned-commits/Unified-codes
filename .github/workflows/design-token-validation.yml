@@ -1,0 +1,31 @@
+name: Design token validation
+
+on:
+  pull_request:
+    paths:
+      - "design-system/**"
+      - "scripts/validate_design_tokens.py"
+      - ".github/workflows/design-token-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "design-system/**"
+      - "scripts/validate_design_tokens.py"
+      - ".github/workflows/design-token-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-tokens:
+    name: Validate design tokens and baseline contrast
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate token structure and contrast
+        run: python scripts/validate_design_tokens.py
