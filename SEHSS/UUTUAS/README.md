@@ -71,6 +71,16 @@ Use official university sources first, followed by national regulators/qualifica
 
 Hard constraints must never be silently relaxed to improve a score. Infeasible cases must be reported with the reason and the smallest explainable conflict set where possible.
 
+## 5A. Executable prototype baseline — 23 December 2026
+
+A first UUTUAS timetable-validation engine prototype is available in [engine/](engine/README.md). Its current release candidate validates explicit timetable-event records and detects room double-booking, overlapping student cohorts, overlapping instructors, room-capacity excesses and unknown room references. Times require ISO-8601 offsets and are normalized to UTC for interval comparisons. Credit-to-workload calculation returns no estimate unless an institution/jurisdiction-specific conversion is explicitly supplied.
+
+- Ten local standard-library unit tests passed.
+- GitHub Actions validation passed: [run 51348326175](https://github.com/okinyioned-commits/Unified-codes/actions/runs/51348326175).
+- Draft implementation PR: [#3](https://github.com/okinyioned-commits/Unified-codes/pull/3).
+
+This is a prototype validator, not a timetable optimizer or global data platform. Recurrence expansion, campus travel, staff availability, accessibility/equipment rules, examination scheduling, source ingestion, multi-tenant security, deployment and official acceptance remain outstanding.
+
 ## 6. Human authority and operating model
 
 The system may perform authorized discovery, extraction, classification, deduplication, draft analysis, testing and reporting without requiring the user to repeat "Go" for every routine step, where connected tools and permissions allow.
