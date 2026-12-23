@@ -187,3 +187,16 @@ The following gates need real evidence or competent authorization and cannot be 
 - Search results cover the connected owner repositories returned by the linked accounts and the owner-scoped open issue/PR queries.
 - A status written in repository documentation is not independent proof of a live system condition. Dated claims, especially Supabase/Vercel deployment and settings, need a current check before operational decisions.
 - This file is an index for coordination only. It does not control any independent system, alter constitutions, authorize data exchange or replace each repository's own records and acceptance authority.
+
+
+## 9. Post-snapshot changes and verification addendum
+
+The original inventory was captured before this audit PR and before the later Luffy workflow repair PR were created. The 35-PR count is therefore the search snapshot, not a live count that includes this audit PR or the subsequent Luffy repair PR.
+
+- **UUTUAS:** PR #3's latest-head validation completed successfully on 23 December 2026 (push run 51348480080; pull-request run 51348491978). All ten unit tests and synthetic JSON validation passed.
+- **Luffy daily review:** a separate follow-up audit found the East Blue daily-review workflow had failed on 22 December because ReportLab was not installed and the workflow staged a different output directory from the one generated. [EAST-BLUE PR #71](https://github.com/okinyioned-commits/EAST-BLUE/pull/71) corrects both faults, adds pull-request validation and separates read-only generation from write-enabled publication. [PR validation run 51349480202](https://github.com/okinyioned-commits/EAST-BLUE/actions/runs/51349480202) passed. The PR remains open/draft; the scheduled default-branch publish path has not yet been validated after merge.
+- **MJ CI:** the new workflow in [MJ PR #3](https://github.com/obedokinyi168-lgtm/MJ/pull/3) triggered but both attempts failed without usable step-level log detail. The independent local 6/6 unit-test result remains valid; CI is not marked as passing and diagnosis remains open.
+- **UI/UX design tokens:** validation run 51330828866 passed token structure and baseline contrast checks. This does not resolve upstream source/licence review or the PR #1 merge conflict.
+- **FIB:** PR #2's Go format, unit-test and vet checks passed, and foundation validation passed. FIB remains disabled and disconnected.
+
+The snapshot inventory is preserved as a point-in-time record. Subsequent pull requests and checks are addenda rather than retroactive changes to the original search result.
